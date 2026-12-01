@@ -1,0 +1,64 @@
+:root {
+  color-scheme: dark;
+  font-family: system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #111827;
+  color: #f9fafb;
+}
+
+header {
+  height: 64px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 16px;
+  background: #1f2937;
+}
+
+h1 { font-size: 20px; margin-right: auto; }
+
+main {
+  display: grid;
+  grid-template-columns: minmax(500px, 2fr) minmax(260px, 1fr);
+  height: calc(100vh - 64px);
+}
+
+#workspace { height: 100%; }
+
+aside {
+  display: flex;
+  flex-direction: column;
+  padding: 16px;
+  border-left: 1px solid #374151;
+}
+
+pre {
+  flex: 1;
+  overflow: auto;
+  padding: 12px;
+  background: #030712;
+  color: #d1fae5;
+  white-space: pre-wrap;
+}
+
+button, select {
+  padding: 8px 12px;
+  border-radius: 6px;
+}
+
+button {
+  border: 0;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+}
+
+@media (max-width: 800px) {
+  main { grid-template-columns: 1fr; grid-template-rows: 60vh 40vh; }
+  aside { border-left: 0; border-top: 1px solid #374151; }
+}
