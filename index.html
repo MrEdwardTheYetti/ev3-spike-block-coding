@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EV3 & Spike Prime Block Coding</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://unpkg.com/blockly/blockly.min.js"></script>
+</head>
+<body>
+  <header>
+    <h1>EV3 & SPIKE Prime Blocks</h1>
+    <label for="platform">Platform:</label>
+    <select id="platform">
+      <option value="ev3">Pybricks EV3</option>
+      <option value="spike">SPIKE Prime</option>
+    </select>
+  </header>
+
+  <main>
+    <div id="workspace"></div>
+    <aside>
+      <h2>Generated Python</h2>
+      <pre id="code"># Add blocks to generate code</pre>
+      <button id="download">Download Python</button>
+    </aside>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
